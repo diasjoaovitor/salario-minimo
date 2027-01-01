@@ -2,6 +2,8 @@
 
 Consulta do valor do salário mínimo no Brasil em cada mês, desde julho de 1994, quando o real entrou em circulação.
 
+**[Acesse o site](https://diasjoaovitor.github.io/salario-minimo/)**
+
 <p align="center">
   <img src=".github/screenshot.png" alt="Salário mínimo de dezembro de 2026: R$ 1.621,00" width="700">
 </p>
