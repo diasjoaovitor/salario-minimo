@@ -1,0 +1,96 @@
+:root {
+  --primary: 109 109 189;
+  --panel: 209 209 240;
+  --text: #2b2b66;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 1.25rem;
+  background: linear-gradient(
+      to right,
+      rgb(var(--primary)),
+      rgb(var(--primary) / 30%)
+    )
+    #fff;
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+main,
+footer {
+  width: 100%;
+  max-width: 560px;
+  border-radius: 8px;
+  background-color: rgb(var(--panel));
+}
+
+main {
+  display: grid;
+  justify-items: center;
+  gap: 2.5rem;
+  padding: 2.5rem 1.25rem;
+}
+
+h1 {
+  font-size: clamp(1.5rem, 7vw, 2rem);
+}
+
+form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+select,
+button {
+  height: 2.5rem;
+  padding: 0 0.625rem;
+  border: 1px solid rgb(var(--primary));
+  border-radius: 4px;
+  background-color: #fff;
+  color: #000;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+output {
+  font-size: clamp(1.5rem, 9vw, 2.25rem);
+  font-weight: bold;
+}
+
+output[data-error] {
+  font-size: 1.25rem;
+}
+
+footer {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
